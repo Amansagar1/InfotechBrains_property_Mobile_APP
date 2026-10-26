@@ -1,7 +1,6 @@
 # IDE / Editor
 .idea/
 *.iml
-.vscode/
 
 # OS Files
 .DS_Store
@@ -11,3 +10,4 @@ Thumbs.db
 node_modules/
 build/
 .gradle/
+config.bat
